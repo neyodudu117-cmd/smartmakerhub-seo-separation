@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /dashboard
+Disallow: /revenue
+Disallow: /expenses
+Disallow: /goals
+
+# Block AI training crawlers
+User-agent: GPTBot
+Disallow: /
+
+# Allow Google Ads bot (needed for ad performance)
+User-agent: AdsBot-Google
+Allow: /
+
+# SEO SEPARATION (2026-05-29): Sitemap references .co.uk — not .com
+Sitemap: https://smartmakerhub.co.uk/sitemap.xml
